@@ -1,0 +1,618 @@
+*{
+    margin: 0;
+
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:wght@200;300;400;500;600;700&display=swap');
+.cabecalho{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+
+}
+
+
+
+
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+.foto-perfil {
+    max-width: 6%; /* ajuste o tamanho conforme necessário */
+    height: auto;
+    border-radius: 50%; /* opcional: deixa a imagem redonda */
+}
+
+
+.perfil-info{
+    display: flex;
+    
+}
+
+.perfil-info .titulo-descricao{
+    margin-left: 20px;
+}
+
+.titulo-descricao {
+    display: flex;
+    flex-direction: column;
+    
+}   
+
+header{
+   background-color: rgba(0, 0, 0, 0.3); 
+   backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px); /* compatibilidade com Safari */
+    box-shadow: 0px 10px 10px rgba(0, 0, 0, 0.3);
+    display: flex;
+    position: fixed;
+    top: 0px;
+}
+
+.titulo-descricao h1{
+    font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  font-size: 20px;
+  color: #fff;
+}
+
+.titulo-descricao p{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 20px;
+    color: #94C0B4;
+}
+
+
+.cabecalho ul{
+    display: flex;
+    margin-right: 30px;
+
+}
+.cabecalho ul li{
+    display: flex;
+    margin-left: 20px;
+    
+}
+
+.cabecalho ul li a{
+    color: #fff;
+    text-decoration: none;
+    font-family: "Poppins";
+    font-weight: 500;
+    
+}
+
+.backgroud-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('/img/fundo\ 1.png');
+    z-index: -2;
+    filter: opacity(5px);
+
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;
+    margin: 70px;
+
+}
+
+.container_img img{
+    max-width: 400px;
+    border-radius: 25px;
+    border: 3px #9EA193 solid;
+    margin-top: 100px;
+    
+}
+
+.text_descricao p{
+    color: #fff;
+    font-family: "Montserrat";
+    font-weight: 600;
+    max-width: 457px;
+    text-align: justify;
+    margin-top: 170px;
+}
+
+.btn_acoes{
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+
+}
+
+.btn_acoes a{
+    margin-left: 50px;
+}
+
+.botao1{
+    background-color: #82A341;
+    color: #fff;
+    padding: 30px 5px;
+    text-decoration: none;
+    border-radius: 50%;
+    font-family: "Poppins";
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.botao1:hover {
+    background-color: #B1CD7A;
+}
+
+.botao2{
+    background-color: #A9A558;
+    color: #fff;
+    padding: 30px 10px;
+    text-decoration: none;
+    border-radius: 50%;
+    font-family: "Poppins";
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.botao2:hover {
+    background-color: #CFCA6E;
+}
+
+.botao3{
+    background-color: #A55C42;
+    color: #fff;
+    padding: 30px 10px;
+    text-decoration: none;
+    border-radius: 50%;
+    font-family: "Poppins";
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.botao3:hover {
+    background-color: #CD7354;
+}
+
+.pt2_title{
+    margin-top: 205px;
+    height: 1024px;
+    background-color: #161F2B;
+    
+}
+
+.title_txt_projetos{
+    color: #fff;
+    font-family: "Poppins";
+    padding-top: 200px;
+    padding-left: 20px;
+    
+}
+
+.quebra-projetos{
+    width: 50%;
+}
+
+.container_projeto{
+    padding-left: 50px;
+    display: flex;
+    flex-direction: column;
+    width: 60vh;
+    padding: 40px;
+}
+
+.img_prj{
+    padding-top: 50px;
+}
+
+.img_prj1{
+    padding-top: 18vh;
+}
+
+.prj_img_txt{
+    display: flex;
+}
+
+.txt_prj{
+    color: #fff;
+    font-family: "Poppins";
+    font-weight: 600;
+    max-width: 40%;
+    text-align: justify;
+    padding-top: 10vh;
+}
+
+.prj_img{
+    padding-top: 5vh;
+}
+
+
+
+                    /*CURRICULO*/
+.curriculo{
+    
+    height: 1024px;
+    background-color: #161F2B;
+    
+}
+
+.title_curriculo{
+        color: #fff;
+    font-family: "Poppins";
+    padding-top: 200px;
+    padding-left: 20px;
+    
+}
+
+
+
+#exp_prof{
+    max-width: 30%;
+}
+
+.exp_proficional {
+    background-color: #000812;
+    color:#fff;
+    margin-top: 15%;
+    padding-bottom: 10vh;
+}
+
+.title_exp{
+    margin: 30px;
+    font-family: "Poppins";
+    font-weight: 400;
+    padding-top: 30px;
+}
+
+.empregos{
+    display: flex;
+    line-height: 1.6;
+    justify-content: space-between;
+    margin-right: 30px;
+}
+    /* CORREIOS */
+    .correios{
+        margin-top: 10px;
+        margin-left: 50px;
+        max-width: 50%;
+    }
+
+    .correios h2{
+        font-family: "Poppins";
+        font-weight: 300;
+    }
+
+
+    .content_correios{
+        display: flex;
+        justify-content: space-between;
+        margin-top: 20px
+    }
+    .img_correios{
+        position: relative;
+
+    }
+
+    .links_correios{
+        font-family: "Montserrat";
+    }
+
+    .empregos h4{
+        margin-top: 30px;
+    }
+
+    .content_correios img{
+        max-height: 109px;
+
+    }
+        /* AMAGGI */
+      .amaggi{
+        margin-top: 10px;
+        margin-left: 10px;
+        max-width: 50%;
+    }
+
+    .amaggi h2{
+        font-family: "Poppins";
+        font-weight: 300;
+    }
+
+
+    .content_amaggi{
+        display: flex;
+        justify-content: space-between;
+        margin-top: 20px
+    }
+    .img_correios{
+        position: relative;
+
+    }
+
+    .links_correios{
+        font-family: "Montserrat";
+    }
+
+
+
+    .content_amaggi img{
+        max-height: 109px;
+
+    }
+
+
+
+
+
+            /*FORMAÇÃO ACADEMICA*/
+
+
+
+.formacao_academica{
+    padding-top: 100px;
+    background-color: #161F2B;
+    height: 1020px;
+}
+
+.title_formac{
+           color: #fff;
+    font-family: "Poppins";
+    padding-top: 200px;
+    padding-left: 20px;
+    display: flex;
+    justify-content: space-between;
+    max-width: 40%;
+}
+
+#forma_academica{
+    max-width: 45%;
+}
+
+.formacao{
+    background-color: #000812;
+    color:#fff;
+    margin-top: 15%;
+    padding-bottom: 10vh;
+    display: flex;
+    justify-content: space-between;
+    max-height: 30%;
+    height: 100%;
+}
+/*ensino medio*/
+.ensino_medio{
+    margin-top: 10px;
+        margin-left: 50px;
+        max-width: 50%;
+}
+
+.ensino_medio h2{
+    padding-top:10px;
+    font-family: 'Poppins';
+    font-weight: 300;
+    padding: 50px;
+}
+
+.ensino_medio h3{
+    font-weight: 400;
+}
+.lista_ensino_medio{
+    font-family: "Montserrat";
+}
+
+.lista_ensino_medio ul{
+    list-style-type: none;
+}
+.materias{
+    padding-left: 10%;
+    padding-top: 5px;
+}
+
+/*curso prepara */
+
+.curso_prepara{
+    margin-top: 10px;
+        margin-right: 50px;
+        max-width: 50%;
+}
+
+.curso_prepara h2{
+    padding-top:10px;
+    font-family: 'Poppins';
+    font-weight: 300;
+    padding: 50px;
+}
+
+.lista_prepara h3{
+    font-weight: 400;
+}
+.lista_prepara{
+    font-family: "Montserrat";
+}
+
+.lista_prepara ul{
+    list-style-type: none;
+}
+
+.img_linguagens{
+    max-width: 100%;
+    width: 100%;
+    background-color: #000812;
+
+}
+
+.img_linguagens .img{
+    height: 60px;
+    padding: 10px;
+    padding-left: 20px;
+}
+
+.imgs{
+    max-width: 40%;
+    padding-left: 700px;
+}
+
+
+/* competencias e agregação*/
+
+.competencia_agregar{
+    height: 1024px;
+    background-color: #161F2B;
+    display: flex;
+    justify-content: space-between;
+}
+
+/*competencia*/
+
+.competencia{
+    margin-top: 200px;
+    background-color: #000812;
+    color: #fff;
+    max-width: 40%;
+    max-height: 600px;
+}
+
+.itens_competencia{
+    padding: 50px;
+}
+
+.competencia hr{
+    max-width: 70%;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    margin-left: 20px;
+    
+}
+
+.title_compet{
+    font-family: "Poppins";
+    font-size: 30px;
+    margin-bottom: 40px;
+}
+
+.title_competencia{
+    font-family: "Poppins";
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.iten_compet{
+    font-family: "Montserrat";
+    margin-bottom: 5px;
+}
+
+.linguas{
+        font-family: "Montserrat";
+    margin-bottom: 5px;
+}
+
+/*Agregar*/
+
+.agregar{
+    color: #fff;
+    max-width: 40%;
+    max-height: 600px;
+    margin-top: 200px;
+    text-align: justify;
+    margin-right: 100px;
+}
+
+.descricao_agregar{
+    font-family: "Montserrat";
+    line-height: 30px;
+}
+
+.title_agregar{
+    align-items: center;
+    padding: 20px;
+    font-family: "Poppins";
+    margin-bottom: 40px;
+}
+
+.footer{
+    background-color: #000812;
+    max-height: 500px;
+}
+
+.main_footer{
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+}
+/*texto final footer*/
+
+.descricao_final{
+    color: #fff;
+    max-width: 25%;
+}
+
+.descricao_title{
+    font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  font-size: 20px;
+}
+
+.descricao_title_final{
+  font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 20p´x;
+    color: #94C0B4;
+    margin-bottom: 30px;
+}
+
+
+.breve_texto{
+    font-family: "Montserrat";
+    text-align: justify;
+}
+
+/*contatos*/
+
+.contato{
+    color: #fff;
+    font-family: "Poppins";
+    justify-content: center;
+    align-items: center;
+}
+
+
+.contato h1{
+    margin-left: 32%;
+}
+.img_contato{
+   margin-left: 20px;
+    
+}
+
+
+/*links basicos*/
+
+.links_iniciais{
+    color: #fff;
+    text-decoration: none;
+}
+.itens_links_iniciais{
+    list-style: none;
+    color: #fff;
+    text-decoration: none;
+    font-family: "Poppins";
+    line-height: 60px;
+    padding-right: 50px;
+}
+
+.copyright{
+    background-color: #000812;
+    color: #fff;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    display: flex;
+    justify-content: center;
+}
